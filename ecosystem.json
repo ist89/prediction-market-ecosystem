@@ -1042,6 +1042,16 @@
       "imageUrl": "https://pbs.twimg.com/profile_images/1966153625333542920/ep5n_wqu_400x400.jpg",
       "heroImageUrl": "https://pbs.twimg.com/profile_banners/1964710323304202240/1759716703/1500x500",
       "twitterXUrl": "https://x.com/cobotgg"
+    },
+    {
+      "key": "omnimarketx",
+      "name": "OmniMarketX",
+      "url": "https://www.omnimarketx.com/",
+      "description": "Social prediction market with public predictor track records, leaderboards and groups. LMSR pricing, practice mode, and a public API and MCP server for market data and practice trading.",
+      "tags": ["Platform", "Community"],
+      "imageUrl": "https://www.omnimarketx.com/icon.png",
+      "heroImageUrl": "https://www.omnimarketx.com/og-image.png",
+      "twitterXUrl": "https://x.com/Omnimarketx_com"
     }
   ]
 }
